@@ -1,0 +1,553 @@
+requested_scope,requested_sector,source_column,indicator,family,source,source_scope,source_sector,status,risk_share,moe_pp,n_valid,n_eff,level,level_certain
+Kenya,All sectors,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,38.5,5.0,1024.0,368.5,Elevated,True
+Kenya,All sectors,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,18.0,3.9,1014.0,364.1,Moderate,False
+Kenya,All sectors,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,25.3,4.4,1023.0,367.6,Moderate,True
+Kenya,All sectors,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,40.8,5.0,1022.0,367.5,Elevated,True
+Kenya,All sectors,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,16.2,3.8,1021.0,366.9,Moderate,False
+Kenya,All sectors,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,22.2,4.2,1023.0,368.5,Moderate,True
+Kenya,All sectors,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,24.8,4.5,1008.0,358.7,Moderate,True
+Kenya,All sectors,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,17.7,3.9,1024.0,368.5,Moderate,False
+Kenya,All sectors,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,11.9,3.3,1024.0,368.5,Low,False
+Kenya,All sectors,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,17.2,3.9,1022.0,367.5,Moderate,False
+Kenya,All sectors,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,40.1,5.0,1022.0,367.7,Elevated,True
+Kenya,All sectors,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,43.9,5.1,1024.0,368.5,Elevated,True
+Kenya,All sectors,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,38.6,5.0,1023.0,367.5,Elevated,True
+Kenya,All sectors,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,64.3,4.9,1022.0,366.6,High,True
+Kenya,All sectors,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,16.6,3.8,1023.0,368.0,Moderate,False
+Kenya,All sectors,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,11.9,3.3,1021.0,367.2,Low,False
+Kenya,All sectors,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,14.4,3.6,1021.0,367.4,Low,False
+Kenya,All sectors,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,54.1,5.1,1015.0,366.7,Context only,
+Kenya,All sectors,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,84.0,3.7,1023.0,368.3,Context only,
+Kenya,All sectors,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,79.6,4.1,1012.0,365.5,Context only,
+Kenya,All sectors,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,14.5,3.7,969.0,355.2,Context only,
+Kenya,All sectors,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,25.2,5.5,650.0,236.1,Moderate,False
+Kenya,All sectors,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,direct,19.8,4.4,873.0,314.5,Moderate,True
+Kenya,Business & financial services,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.5,5.0,1024.0,368.5,Elevated,True
+Kenya,Business & financial services,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,18.0,3.9,1014.0,364.1,Moderate,False
+Kenya,Business & financial services,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.3,4.4,1023.0,367.6,Moderate,True
+Kenya,Business & financial services,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.8,5.0,1022.0,367.5,Elevated,True
+Kenya,Business & financial services,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.2,3.8,1021.0,366.9,Moderate,False
+Kenya,Business & financial services,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,22.2,4.2,1023.0,368.5,Moderate,True
+Kenya,Business & financial services,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,24.8,4.5,1008.0,358.7,Moderate,True
+Kenya,Business & financial services,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.7,3.9,1024.0,368.5,Moderate,False
+Kenya,Business & financial services,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1024.0,368.5,Low,False
+Kenya,Business & financial services,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.2,3.9,1022.0,367.5,Moderate,False
+Kenya,Business & financial services,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.1,5.0,1022.0,367.7,Elevated,True
+Kenya,Business & financial services,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,43.9,5.1,1024.0,368.5,Elevated,True
+Kenya,Business & financial services,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.6,5.0,1023.0,367.5,Elevated,True
+Kenya,Business & financial services,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,64.3,4.9,1022.0,366.6,High,True
+Kenya,Business & financial services,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.6,3.8,1023.0,368.0,Moderate,False
+Kenya,Business & financial services,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1021.0,367.2,Low,False
+Kenya,Business & financial services,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.4,3.6,1021.0,367.4,Low,False
+Kenya,Business & financial services,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,54.1,5.1,1015.0,366.7,Context only,
+Kenya,Business & financial services,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,84.0,3.7,1023.0,368.3,Context only,
+Kenya,Business & financial services,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,79.6,4.1,1012.0,365.5,Context only,
+Kenya,Business & financial services,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.5,3.7,969.0,355.2,Context only,
+Kenya,Business & financial services,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.2,5.5,650.0,236.1,Moderate,False
+Kenya,Business & financial services,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,19.8,4.4,873.0,314.5,Moderate,True
+Kenya,Construction,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,58.3,13.8,115.0,49.1,High,False
+Kenya,Construction,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,21.3,11.5,115.0,49.1,Moderate,False
+Kenya,Construction,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,18.1,10.8,115.0,49.1,Moderate,False
+Kenya,Construction,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,43.1,14.0,114.0,48.1,Elevated,False
+Kenya,Construction,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,17.2,10.6,115.0,49.1,Moderate,False
+Kenya,Construction,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,16.8,10.5,115.0,49.1,Moderate,False
+Kenya,Construction,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,18.3,10.9,114.0,48.1,Moderate,False
+Kenya,Construction,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,11.9,9.0,115.0,49.1,Low,False
+Kenya,Construction,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,10.1,8.4,115.0,49.1,Low,False
+Kenya,Construction,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,15.4,10.1,115.0,49.1,Moderate,False
+Kenya,Construction,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,41.0,13.8,114.0,49.0,Elevated,False
+Kenya,Construction,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,39.8,13.7,115.0,49.1,Elevated,False
+Kenya,Construction,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,39.0,13.6,115.0,49.1,Elevated,False
+Kenya,Construction,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,60.3,13.8,114.0,48.1,High,False
+Kenya,Construction,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,14.1,9.7,115.0,49.1,Low,False
+Kenya,Construction,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,7.2,7.2,115.0,49.1,Low,True
+Kenya,Construction,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,15.7,10.2,115.0,49.1,Moderate,False
+Kenya,Construction,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,40.6,13.7,115.0,49.1,Context only,
+Kenya,Construction,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,84.5,10.2,114.0,48.9,Context only,
+Kenya,Construction,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,77.4,11.7,114.0,48.8,Context only,
+Kenya,Construction,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,8.7,7.8,112.0,49.9,Context only,
+Kenya,Construction,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,36.1,15.5,83.0,37.1,Elevated,False
+Kenya,Construction,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,direct,24.4,12.6,105.0,44.3,Moderate,False
+Kenya,Food & accommodation,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,32.0,12.6,139.0,52.8,Elevated,False
+Kenya,Food & accommodation,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,20.2,10.9,138.0,52.5,Moderate,False
+Kenya,Food & accommodation,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,27.6,12.1,139.0,52.8,Moderate,False
+Kenya,Food & accommodation,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,31.6,12.5,139.0,52.8,Elevated,False
+Kenya,Food & accommodation,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,19.5,10.8,137.0,52.0,Moderate,False
+Kenya,Food & accommodation,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,18.0,10.4,139.0,52.8,Moderate,False
+Kenya,Food & accommodation,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,16.8,10.3,135.0,50.7,Moderate,False
+Kenya,Food & accommodation,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,24.7,11.6,139.0,52.8,Moderate,False
+Kenya,Food & accommodation,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,14.1,9.4,139.0,52.8,Low,False
+Kenya,Food & accommodation,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,19.5,10.7,138.0,52.7,Moderate,False
+Kenya,Food & accommodation,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,44.1,13.4,139.0,52.8,Elevated,False
+Kenya,Food & accommodation,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,48.8,13.5,139.0,52.8,Elevated,False
+Kenya,Food & accommodation,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,37.7,13.1,139.0,52.8,Elevated,False
+Kenya,Food & accommodation,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,56.7,13.4,139.0,52.8,High,False
+Kenya,Food & accommodation,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,17.5,10.3,138.0,52.3,Moderate,False
+Kenya,Food & accommodation,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,10.1,8.1,139.0,52.8,Low,False
+Kenya,Food & accommodation,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,11.6,8.6,139.0,52.8,Low,False
+Kenya,Food & accommodation,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,43.6,13.4,139.0,52.8,Context only,
+Kenya,Food & accommodation,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,89.3,8.3,139.0,52.8,Context only,
+Kenya,Food & accommodation,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,80.1,10.8,139.0,52.8,Context only,
+Kenya,Food & accommodation,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,15.5,10.0,133.0,50.2,Context only,
+Kenya,Food & accommodation,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,21.2,13.0,94.0,37.8,Moderate,False
+Kenya,Food & accommodation,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,direct,7.9,8.2,112.0,42.3,Low,False
+Kenya,Manufacturing,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,34.0,10.6,366.0,76.8,Elevated,False
+Kenya,Manufacturing,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,10.0,6.7,362.0,76.3,Low,False
+Kenya,Manufacturing,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,18.1,8.6,366.0,76.8,Moderate,False
+Kenya,Manufacturing,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,34.3,10.6,366.0,76.8,Elevated,False
+Kenya,Manufacturing,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,10.7,6.9,366.0,76.8,Low,False
+Kenya,Manufacturing,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,21.5,9.2,365.0,76.7,Moderate,False
+Kenya,Manufacturing,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,27.3,10.1,362.0,74.4,Moderate,False
+Kenya,Manufacturing,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,18.5,8.7,366.0,76.8,Moderate,False
+Kenya,Manufacturing,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,14.0,7.8,366.0,76.8,Low,False
+Kenya,Manufacturing,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,18.8,8.7,366.0,76.8,Moderate,False
+Kenya,Manufacturing,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,39.2,10.9,366.0,76.8,Elevated,False
+Kenya,Manufacturing,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,32.4,10.5,366.0,76.8,Elevated,False
+Kenya,Manufacturing,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,30.4,10.3,366.0,76.8,Elevated,False
+Kenya,Manufacturing,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,65.0,10.7,366.0,76.8,High,True
+Kenya,Manufacturing,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,10.6,6.9,366.0,76.8,Low,False
+Kenya,Manufacturing,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,7.4,5.9,365.0,76.6,Low,True
+Kenya,Manufacturing,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,16.2,8.2,365.0,76.7,Moderate,False
+Kenya,Manufacturing,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,47.5,11.2,363.0,76.4,Context only,
+Kenya,Manufacturing,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,70.2,10.2,366.0,76.8,Context only,
+Kenya,Manufacturing,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,73.9,9.9,362.0,76.4,Context only,
+Kenya,Manufacturing,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,22.4,9.5,330.0,74.3,Context only,
+Kenya,Manufacturing,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,23.3,12.1,235.0,47.2,Moderate,False
+Kenya,Manufacturing,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,direct,28.8,11.1,312.0,64.2,Moderate,False
+Kenya,Other,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.5,5.0,1024.0,368.5,Elevated,True
+Kenya,Other,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,18.0,3.9,1014.0,364.1,Moderate,False
+Kenya,Other,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.3,4.4,1023.0,367.6,Moderate,True
+Kenya,Other,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.8,5.0,1022.0,367.5,Elevated,True
+Kenya,Other,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.2,3.8,1021.0,366.9,Moderate,False
+Kenya,Other,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,22.2,4.2,1023.0,368.5,Moderate,True
+Kenya,Other,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,24.8,4.5,1008.0,358.7,Moderate,True
+Kenya,Other,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.7,3.9,1024.0,368.5,Moderate,False
+Kenya,Other,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1024.0,368.5,Low,False
+Kenya,Other,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.2,3.9,1022.0,367.5,Moderate,False
+Kenya,Other,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.1,5.0,1022.0,367.7,Elevated,True
+Kenya,Other,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,43.9,5.1,1024.0,368.5,Elevated,True
+Kenya,Other,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.6,5.0,1023.0,367.5,Elevated,True
+Kenya,Other,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,64.3,4.9,1022.0,366.6,High,True
+Kenya,Other,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.6,3.8,1023.0,368.0,Moderate,False
+Kenya,Other,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1021.0,367.2,Low,False
+Kenya,Other,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.4,3.6,1021.0,367.4,Low,False
+Kenya,Other,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,54.1,5.1,1015.0,366.7,Context only,
+Kenya,Other,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,84.0,3.7,1023.0,368.3,Context only,
+Kenya,Other,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,79.6,4.1,1012.0,365.5,Context only,
+Kenya,Other,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.5,3.7,969.0,355.2,Context only,
+Kenya,Other,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.2,5.5,650.0,236.1,Moderate,False
+Kenya,Other,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,19.8,4.4,873.0,314.5,Moderate,True
+Kenya,Retail trade,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,44.0,12.2,158.0,63.3,Elevated,False
+Kenya,Retail trade,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,28.4,11.3,155.0,61.2,Moderate,False
+Kenya,Retail trade,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,33.4,11.6,158.0,63.3,Elevated,False
+Kenya,Retail trade,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,46.8,12.3,158.0,63.3,Elevated,False
+Kenya,Retail trade,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,18.8,9.7,157.0,62.5,Moderate,False
+Kenya,Retail trade,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,28.2,11.1,158.0,63.3,Moderate,False
+Kenya,Retail trade,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,27.0,11.1,154.0,61.2,Moderate,False
+Kenya,Retail trade,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,18.3,9.5,158.0,63.3,Moderate,False
+Kenya,Retail trade,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,10.4,7.5,158.0,63.3,Low,False
+Kenya,Retail trade,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,12.0,8.0,158.0,63.3,Low,False
+Kenya,Retail trade,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,46.7,12.3,158.0,63.3,Elevated,False
+Kenya,Retail trade,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,52.7,12.3,158.0,63.3,High,False
+Kenya,Retail trade,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,45.8,12.3,158.0,63.3,Elevated,False
+Kenya,Retail trade,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,74.1,10.8,158.0,63.3,High,True
+Kenya,Retail trade,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,16.7,9.2,158.0,63.3,Moderate,False
+Kenya,Retail trade,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,16.9,9.2,157.0,63.2,Moderate,False
+Kenya,Retail trade,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,14.7,8.7,157.0,63.3,Low,False
+Kenya,Retail trade,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,79.9,9.9,155.0,62.3,Context only,
+Kenya,Retail trade,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,88.2,8.0,158.0,63.3,Context only,
+Kenya,Retail trade,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,84.2,9.1,154.0,61.2,Context only,
+Kenya,Retail trade,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,7.1,6.4,157.0,62.4,Context only,
+Kenya,Retail trade,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,15.6,10.4,98.0,46.6,Moderate,False
+Kenya,Retail trade,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,direct,23.4,11.4,135.0,53.2,Moderate,False
+Kenya,Transport & storage,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.5,5.0,1024.0,368.5,Elevated,True
+Kenya,Transport & storage,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,18.0,3.9,1014.0,364.1,Moderate,False
+Kenya,Transport & storage,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.3,4.4,1023.0,367.6,Moderate,True
+Kenya,Transport & storage,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.8,5.0,1022.0,367.5,Elevated,True
+Kenya,Transport & storage,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.2,3.8,1021.0,366.9,Moderate,False
+Kenya,Transport & storage,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,22.2,4.2,1023.0,368.5,Moderate,True
+Kenya,Transport & storage,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,24.8,4.5,1008.0,358.7,Moderate,True
+Kenya,Transport & storage,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.7,3.9,1024.0,368.5,Moderate,False
+Kenya,Transport & storage,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1024.0,368.5,Low,False
+Kenya,Transport & storage,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.2,3.9,1022.0,367.5,Moderate,False
+Kenya,Transport & storage,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.1,5.0,1022.0,367.7,Elevated,True
+Kenya,Transport & storage,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,43.9,5.1,1024.0,368.5,Elevated,True
+Kenya,Transport & storage,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.6,5.0,1023.0,367.5,Elevated,True
+Kenya,Transport & storage,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,64.3,4.9,1022.0,366.6,High,True
+Kenya,Transport & storage,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.6,3.8,1023.0,368.0,Moderate,False
+Kenya,Transport & storage,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1021.0,367.2,Low,False
+Kenya,Transport & storage,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.4,3.6,1021.0,367.4,Low,False
+Kenya,Transport & storage,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,54.1,5.1,1015.0,366.7,Context only,
+Kenya,Transport & storage,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,84.0,3.7,1023.0,368.3,Context only,
+Kenya,Transport & storage,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,79.6,4.1,1012.0,365.5,Context only,
+Kenya,Transport & storage,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.5,3.7,969.0,355.2,Context only,
+Kenya,Transport & storage,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.2,5.5,650.0,236.1,Moderate,False
+Kenya,Transport & storage,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,19.8,4.4,873.0,314.5,Moderate,True
+Kenya,Wholesale & motor trade,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,29.3,9.7,174.0,85.4,Moderate,False
+Kenya,Wholesale & motor trade,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,9.3,6.2,174.0,85.4,Low,False
+Kenya,Wholesale & motor trade,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,27.7,9.5,173.0,84.4,Moderate,False
+Kenya,Wholesale & motor trade,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,43.3,10.5,174.0,85.4,Elevated,False
+Kenya,Wholesale & motor trade,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,12.0,6.9,174.0,85.4,Low,False
+Kenya,Wholesale & motor trade,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,16.4,7.9,174.0,85.4,Moderate,False
+Kenya,Wholesale & motor trade,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,25.0,9.2,172.0,84.3,Moderate,False
+Kenya,Wholesale & motor trade,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,16.0,7.8,174.0,85.4,Moderate,False
+Kenya,Wholesale & motor trade,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,10.3,6.4,174.0,85.4,Low,False
+Kenya,Wholesale & motor trade,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,18.0,8.2,173.0,84.4,Moderate,False
+Kenya,Wholesale & motor trade,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,30.9,9.8,174.0,85.4,Elevated,False
+Kenya,Wholesale & motor trade,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,43.8,10.5,174.0,85.4,Elevated,False
+Kenya,Wholesale & motor trade,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,43.4,10.6,173.0,84.4,Elevated,False
+Kenya,Wholesale & motor trade,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,68.6,9.9,173.0,84.4,High,True
+Kenya,Wholesale & motor trade,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,19.1,8.3,174.0,85.4,Moderate,False
+Kenya,Wholesale & motor trade,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,10.3,6.5,173.0,84.4,Low,False
+Kenya,Wholesale & motor trade,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,10.6,6.6,173.0,84.4,Low,False
+Kenya,Wholesale & motor trade,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,61.2,10.4,171.0,85.0,Context only,
+Kenya,Wholesale & motor trade,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,86.2,7.3,174.0,85.4,Context only,
+Kenya,Wholesale & motor trade,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,84.9,7.6,172.0,85.2,Context only,
+Kenya,Wholesale & motor trade,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,14.5,7.5,171.0,83.9,Context only,
+Kenya,Wholesale & motor trade,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,28.5,11.7,111.0,57.6,Moderate,False
+Kenya,Wholesale & motor trade,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,direct,18.0,8.7,147.0,74.0,Moderate,False
+Kenya,Education,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Education,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Health,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Kenya,Personal services,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,All sectors,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,39.8,7.6,275.0,159.7,Elevated,True
+Nairobi,All sectors,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,23.1,6.6,268.0,156.4,Moderate,True
+Nairobi,All sectors,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,28.6,7.0,274.0,158.7,Moderate,False
+Nairobi,All sectors,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,45.5,7.7,273.0,158.8,Elevated,False
+Nairobi,All sectors,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,21.2,6.3,275.0,159.7,Moderate,False
+Nairobi,All sectors,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,26.1,6.8,275.0,159.7,Moderate,False
+Nairobi,All sectors,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,29.7,7.2,270.0,155.7,Moderate,False
+Nairobi,All sectors,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,15.8,5.7,275.0,159.7,Moderate,False
+Nairobi,All sectors,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,16.2,5.7,275.0,159.7,Moderate,False
+Nairobi,All sectors,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,20.7,6.3,274.0,158.8,Moderate,False
+Nairobi,All sectors,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,41.1,7.6,275.0,159.7,Elevated,True
+Nairobi,All sectors,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,48.5,7.8,275.0,159.7,Elevated,False
+Nairobi,All sectors,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,40.4,7.6,274.0,158.8,Elevated,True
+Nairobi,All sectors,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,63.7,7.5,273.0,158.0,High,True
+Nairobi,All sectors,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,19.7,6.2,275.0,159.7,Moderate,False
+Nairobi,All sectors,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,15.5,5.6,273.0,158.6,Moderate,False
+Nairobi,All sectors,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,17.6,5.9,273.0,158.7,Moderate,False
+Nairobi,All sectors,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,52.1,7.8,274.0,159.6,Context only,
+Nairobi,All sectors,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,82.6,5.9,275.0,159.7,Context only,
+Nairobi,All sectors,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,81.5,6.0,272.0,158.6,Context only,
+Nairobi,All sectors,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,11.1,5.1,256.0,149.0,Context only,
+Nairobi,All sectors,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,19.0,8.3,150.0,86.4,Moderate,False
+Nairobi,All sectors,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,All sectors,direct,18.0,6.3,246.0,144.9,Moderate,False
+Nairobi,Business & financial services,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.5,5.0,1024.0,368.5,Elevated,True
+Nairobi,Business & financial services,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,18.0,3.9,1014.0,364.1,Moderate,False
+Nairobi,Business & financial services,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.3,4.4,1023.0,367.6,Moderate,True
+Nairobi,Business & financial services,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.8,5.0,1022.0,367.5,Elevated,True
+Nairobi,Business & financial services,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.2,3.8,1021.0,366.9,Moderate,False
+Nairobi,Business & financial services,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,22.2,4.2,1023.0,368.5,Moderate,True
+Nairobi,Business & financial services,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,24.8,4.5,1008.0,358.7,Moderate,True
+Nairobi,Business & financial services,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.7,3.9,1024.0,368.5,Moderate,False
+Nairobi,Business & financial services,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1024.0,368.5,Low,False
+Nairobi,Business & financial services,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.2,3.9,1022.0,367.5,Moderate,False
+Nairobi,Business & financial services,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.1,5.0,1022.0,367.7,Elevated,True
+Nairobi,Business & financial services,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,43.9,5.1,1024.0,368.5,Elevated,True
+Nairobi,Business & financial services,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.6,5.0,1023.0,367.5,Elevated,True
+Nairobi,Business & financial services,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,64.3,4.9,1022.0,366.6,High,True
+Nairobi,Business & financial services,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.6,3.8,1023.0,368.0,Moderate,False
+Nairobi,Business & financial services,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1021.0,367.2,Low,False
+Nairobi,Business & financial services,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.4,3.6,1021.0,367.4,Low,False
+Nairobi,Business & financial services,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,54.1,5.1,1015.0,366.7,Context only,
+Nairobi,Business & financial services,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,84.0,3.7,1023.0,368.3,Context only,
+Nairobi,Business & financial services,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,79.6,4.1,1012.0,365.5,Context only,
+Nairobi,Business & financial services,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.5,3.7,969.0,355.2,Context only,
+Nairobi,Business & financial services,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.2,5.5,650.0,236.1,Moderate,False
+Nairobi,Business & financial services,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,19.8,4.4,873.0,314.5,Moderate,True
+Nairobi,Construction,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,58.3,13.8,115.0,49.1,High,False
+Nairobi,Construction,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,21.3,11.5,115.0,49.1,Moderate,False
+Nairobi,Construction,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,18.1,10.8,115.0,49.1,Moderate,False
+Nairobi,Construction,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,43.1,14.0,114.0,48.1,Elevated,False
+Nairobi,Construction,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,17.2,10.6,115.0,49.1,Moderate,False
+Nairobi,Construction,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,16.8,10.5,115.0,49.1,Moderate,False
+Nairobi,Construction,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,18.3,10.9,114.0,48.1,Moderate,False
+Nairobi,Construction,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,11.9,9.0,115.0,49.1,Low,False
+Nairobi,Construction,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,10.1,8.4,115.0,49.1,Low,False
+Nairobi,Construction,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,15.4,10.1,115.0,49.1,Moderate,False
+Nairobi,Construction,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,41.0,13.8,114.0,49.0,Elevated,False
+Nairobi,Construction,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,39.8,13.7,115.0,49.1,Elevated,False
+Nairobi,Construction,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,39.0,13.6,115.0,49.1,Elevated,False
+Nairobi,Construction,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,60.3,13.8,114.0,48.1,High,False
+Nairobi,Construction,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,14.1,9.7,115.0,49.1,Low,False
+Nairobi,Construction,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,7.2,7.2,115.0,49.1,Low,True
+Nairobi,Construction,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,15.7,10.2,115.0,49.1,Moderate,False
+Nairobi,Construction,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,40.6,13.7,115.0,49.1,Context only,
+Nairobi,Construction,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,84.5,10.2,114.0,48.9,Context only,
+Nairobi,Construction,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,77.4,11.7,114.0,48.8,Context only,
+Nairobi,Construction,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,8.7,7.8,112.0,49.9,Context only,
+Nairobi,Construction,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,36.1,15.5,83.0,37.1,Elevated,False
+Nairobi,Construction,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Construction,fallback,24.4,12.6,105.0,44.3,Moderate,False
+Nairobi,Food & accommodation,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,32.0,12.6,139.0,52.8,Elevated,False
+Nairobi,Food & accommodation,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,20.2,10.9,138.0,52.5,Moderate,False
+Nairobi,Food & accommodation,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,27.6,12.1,139.0,52.8,Moderate,False
+Nairobi,Food & accommodation,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,31.6,12.5,139.0,52.8,Elevated,False
+Nairobi,Food & accommodation,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,19.5,10.8,137.0,52.0,Moderate,False
+Nairobi,Food & accommodation,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,18.0,10.4,139.0,52.8,Moderate,False
+Nairobi,Food & accommodation,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,16.8,10.3,135.0,50.7,Moderate,False
+Nairobi,Food & accommodation,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,24.7,11.6,139.0,52.8,Moderate,False
+Nairobi,Food & accommodation,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,14.1,9.4,139.0,52.8,Low,False
+Nairobi,Food & accommodation,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,19.5,10.7,138.0,52.7,Moderate,False
+Nairobi,Food & accommodation,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,44.1,13.4,139.0,52.8,Elevated,False
+Nairobi,Food & accommodation,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,48.8,13.5,139.0,52.8,Elevated,False
+Nairobi,Food & accommodation,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,37.7,13.1,139.0,52.8,Elevated,False
+Nairobi,Food & accommodation,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,56.7,13.4,139.0,52.8,High,False
+Nairobi,Food & accommodation,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,17.5,10.3,138.0,52.3,Moderate,False
+Nairobi,Food & accommodation,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,10.1,8.1,139.0,52.8,Low,False
+Nairobi,Food & accommodation,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,11.6,8.6,139.0,52.8,Low,False
+Nairobi,Food & accommodation,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,43.6,13.4,139.0,52.8,Context only,
+Nairobi,Food & accommodation,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,89.3,8.3,139.0,52.8,Context only,
+Nairobi,Food & accommodation,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,80.1,10.8,139.0,52.8,Context only,
+Nairobi,Food & accommodation,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,15.5,10.0,133.0,50.2,Context only,
+Nairobi,Food & accommodation,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,21.2,13.0,94.0,37.8,Moderate,False
+Nairobi,Food & accommodation,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Food & accommodation,fallback,7.9,8.2,112.0,42.3,Low,False
+Nairobi,Manufacturing,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,34.0,10.6,366.0,76.8,Elevated,False
+Nairobi,Manufacturing,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,10.0,6.7,362.0,76.3,Low,False
+Nairobi,Manufacturing,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,18.1,8.6,366.0,76.8,Moderate,False
+Nairobi,Manufacturing,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,34.3,10.6,366.0,76.8,Elevated,False
+Nairobi,Manufacturing,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,10.7,6.9,366.0,76.8,Low,False
+Nairobi,Manufacturing,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,21.5,9.2,365.0,76.7,Moderate,False
+Nairobi,Manufacturing,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,27.3,10.1,362.0,74.4,Moderate,False
+Nairobi,Manufacturing,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,18.5,8.7,366.0,76.8,Moderate,False
+Nairobi,Manufacturing,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,14.0,7.8,366.0,76.8,Low,False
+Nairobi,Manufacturing,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,18.8,8.7,366.0,76.8,Moderate,False
+Nairobi,Manufacturing,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,39.2,10.9,366.0,76.8,Elevated,False
+Nairobi,Manufacturing,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,32.4,10.5,366.0,76.8,Elevated,False
+Nairobi,Manufacturing,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,30.4,10.3,366.0,76.8,Elevated,False
+Nairobi,Manufacturing,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,65.0,10.7,366.0,76.8,High,True
+Nairobi,Manufacturing,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,10.6,6.9,366.0,76.8,Low,False
+Nairobi,Manufacturing,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,7.4,5.9,365.0,76.6,Low,True
+Nairobi,Manufacturing,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,16.2,8.2,365.0,76.7,Moderate,False
+Nairobi,Manufacturing,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,47.5,11.2,363.0,76.4,Context only,
+Nairobi,Manufacturing,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,70.2,10.2,366.0,76.8,Context only,
+Nairobi,Manufacturing,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,73.9,9.9,362.0,76.4,Context only,
+Nairobi,Manufacturing,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,22.4,9.5,330.0,74.3,Context only,
+Nairobi,Manufacturing,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,23.3,12.1,235.0,47.2,Moderate,False
+Nairobi,Manufacturing,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Manufacturing,fallback,28.8,11.1,312.0,64.2,Moderate,False
+Nairobi,Other,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.5,5.0,1024.0,368.5,Elevated,True
+Nairobi,Other,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,18.0,3.9,1014.0,364.1,Moderate,False
+Nairobi,Other,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.3,4.4,1023.0,367.6,Moderate,True
+Nairobi,Other,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.8,5.0,1022.0,367.5,Elevated,True
+Nairobi,Other,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.2,3.8,1021.0,366.9,Moderate,False
+Nairobi,Other,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,22.2,4.2,1023.0,368.5,Moderate,True
+Nairobi,Other,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,24.8,4.5,1008.0,358.7,Moderate,True
+Nairobi,Other,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.7,3.9,1024.0,368.5,Moderate,False
+Nairobi,Other,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1024.0,368.5,Low,False
+Nairobi,Other,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.2,3.9,1022.0,367.5,Moderate,False
+Nairobi,Other,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.1,5.0,1022.0,367.7,Elevated,True
+Nairobi,Other,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,43.9,5.1,1024.0,368.5,Elevated,True
+Nairobi,Other,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.6,5.0,1023.0,367.5,Elevated,True
+Nairobi,Other,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,64.3,4.9,1022.0,366.6,High,True
+Nairobi,Other,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.6,3.8,1023.0,368.0,Moderate,False
+Nairobi,Other,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1021.0,367.2,Low,False
+Nairobi,Other,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.4,3.6,1021.0,367.4,Low,False
+Nairobi,Other,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,54.1,5.1,1015.0,366.7,Context only,
+Nairobi,Other,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,84.0,3.7,1023.0,368.3,Context only,
+Nairobi,Other,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,79.6,4.1,1012.0,365.5,Context only,
+Nairobi,Other,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.5,3.7,969.0,355.2,Context only,
+Nairobi,Other,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.2,5.5,650.0,236.1,Moderate,False
+Nairobi,Other,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,19.8,4.4,873.0,314.5,Moderate,True
+Nairobi,Retail trade,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,44.0,12.2,158.0,63.3,Elevated,False
+Nairobi,Retail trade,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,28.4,11.3,155.0,61.2,Moderate,False
+Nairobi,Retail trade,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,33.4,11.6,158.0,63.3,Elevated,False
+Nairobi,Retail trade,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,46.8,12.3,158.0,63.3,Elevated,False
+Nairobi,Retail trade,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,18.8,9.7,157.0,62.5,Moderate,False
+Nairobi,Retail trade,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,28.2,11.1,158.0,63.3,Moderate,False
+Nairobi,Retail trade,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,27.0,11.1,154.0,61.2,Moderate,False
+Nairobi,Retail trade,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,18.3,9.5,158.0,63.3,Moderate,False
+Nairobi,Retail trade,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,10.4,7.5,158.0,63.3,Low,False
+Nairobi,Retail trade,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,12.0,8.0,158.0,63.3,Low,False
+Nairobi,Retail trade,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,46.7,12.3,158.0,63.3,Elevated,False
+Nairobi,Retail trade,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,52.7,12.3,158.0,63.3,High,False
+Nairobi,Retail trade,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,45.8,12.3,158.0,63.3,Elevated,False
+Nairobi,Retail trade,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,74.1,10.8,158.0,63.3,High,True
+Nairobi,Retail trade,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,16.7,9.2,158.0,63.3,Moderate,False
+Nairobi,Retail trade,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,16.9,9.2,157.0,63.2,Moderate,False
+Nairobi,Retail trade,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,14.7,8.7,157.0,63.3,Low,False
+Nairobi,Retail trade,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,79.9,9.9,155.0,62.3,Context only,
+Nairobi,Retail trade,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,88.2,8.0,158.0,63.3,Context only,
+Nairobi,Retail trade,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,84.2,9.1,154.0,61.2,Context only,
+Nairobi,Retail trade,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,7.1,6.4,157.0,62.4,Context only,
+Nairobi,Retail trade,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,15.6,10.4,98.0,46.6,Moderate,False
+Nairobi,Retail trade,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Retail trade,fallback,23.4,11.4,135.0,53.2,Moderate,False
+Nairobi,Transport & storage,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.5,5.0,1024.0,368.5,Elevated,True
+Nairobi,Transport & storage,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,18.0,3.9,1014.0,364.1,Moderate,False
+Nairobi,Transport & storage,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.3,4.4,1023.0,367.6,Moderate,True
+Nairobi,Transport & storage,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.8,5.0,1022.0,367.5,Elevated,True
+Nairobi,Transport & storage,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.2,3.8,1021.0,366.9,Moderate,False
+Nairobi,Transport & storage,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,22.2,4.2,1023.0,368.5,Moderate,True
+Nairobi,Transport & storage,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,24.8,4.5,1008.0,358.7,Moderate,True
+Nairobi,Transport & storage,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.7,3.9,1024.0,368.5,Moderate,False
+Nairobi,Transport & storage,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1024.0,368.5,Low,False
+Nairobi,Transport & storage,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,17.2,3.9,1022.0,367.5,Moderate,False
+Nairobi,Transport & storage,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,40.1,5.0,1022.0,367.7,Elevated,True
+Nairobi,Transport & storage,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,43.9,5.1,1024.0,368.5,Elevated,True
+Nairobi,Transport & storage,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,38.6,5.0,1023.0,367.5,Elevated,True
+Nairobi,Transport & storage,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,64.3,4.9,1022.0,366.6,High,True
+Nairobi,Transport & storage,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,16.6,3.8,1023.0,368.0,Moderate,False
+Nairobi,Transport & storage,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,11.9,3.3,1021.0,367.2,Low,False
+Nairobi,Transport & storage,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.4,3.6,1021.0,367.4,Low,False
+Nairobi,Transport & storage,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,54.1,5.1,1015.0,366.7,Context only,
+Nairobi,Transport & storage,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,84.0,3.7,1023.0,368.3,Context only,
+Nairobi,Transport & storage,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,79.6,4.1,1012.0,365.5,Context only,
+Nairobi,Transport & storage,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,14.5,3.7,969.0,355.2,Context only,
+Nairobi,Transport & storage,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,25.2,5.5,650.0,236.1,Moderate,False
+Nairobi,Transport & storage,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,All sectors,fallback,19.8,4.4,873.0,314.5,Moderate,True
+Nairobi,Wholesale & motor trade,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,28.2,13.5,59.0,42.4,Moderate,False
+Nairobi,Wholesale & motor trade,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,10.0,9.0,59.0,42.4,Low,False
+Nairobi,Wholesale & motor trade,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,29.3,13.9,58.0,41.4,Moderate,False
+Nairobi,Wholesale & motor trade,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,48.2,15.0,59.0,42.4,Elevated,False
+Nairobi,Wholesale & motor trade,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,18.5,11.7,59.0,42.4,Moderate,False
+Nairobi,Wholesale & motor trade,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,16.8,11.2,59.0,42.4,Moderate,False
+Nairobi,Wholesale & motor trade,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,24.8,13.0,59.0,42.4,Moderate,False
+Nairobi,Wholesale & motor trade,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,16.9,11.3,59.0,42.4,Moderate,False
+Nairobi,Wholesale & motor trade,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,14.8,10.7,59.0,42.4,Low,False
+Nairobi,Wholesale & motor trade,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,21.8,12.6,58.0,41.4,Moderate,False
+Nairobi,Wholesale & motor trade,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,34.0,14.3,59.0,42.4,Elevated,False
+Nairobi,Wholesale & motor trade,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,50.2,15.1,59.0,42.4,High,False
+Nairobi,Wholesale & motor trade,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,43.2,15.1,58.0,41.4,Elevated,False
+Nairobi,Wholesale & motor trade,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,70.9,13.8,58.0,41.4,High,True
+Nairobi,Wholesale & motor trade,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,21.3,12.3,59.0,42.4,Moderate,False
+Nairobi,Wholesale & motor trade,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,14.5,10.7,58.0,41.4,Low,False
+Nairobi,Wholesale & motor trade,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,15.5,11.0,58.0,41.4,Moderate,False
+Nairobi,Wholesale & motor trade,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,66.6,14.2,58.0,42.3,Context only,
+Nairobi,Wholesale & motor trade,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,82.6,11.4,59.0,42.4,Context only,
+Nairobi,Wholesale & motor trade,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,87.4,10.0,59.0,42.4,Context only,
+Nairobi,Wholesale & motor trade,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,10.6,9.4,58.0,41.4,Context only,
+Nairobi,Wholesale & motor trade,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",Kenya,Wholesale & motor trade,fallback,28.5,11.7,111.0,57.6,Moderate,False
+Nairobi,Wholesale & motor trade,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",Nairobi,Wholesale & motor trade,direct,19.1,12.4,54.0,38.5,Moderate,False
+Nairobi,Education,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Education,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Health,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,k30,Obstacle: Access to finance,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,g30a,Obstacle: Access to land,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,j30c,Obstacle: Business licensing and permits,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,j30f,Obstacle: Corruption,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,h30,Obstacle: Courts,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,i30,"Obstacle: Crime, theft and disorder",obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,d30b,Obstacle: Customs and trade regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,c30a,Obstacle: Electricity,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,l30b,Obstacle: Inadequately educated workforce,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,l30a,Obstacle: Labour regulations,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,j30e,Obstacle: Political instability,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,e30,Obstacle: Practices of informal-sector competitors,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,j30b,Obstacle: Tax administration,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,j30a,Obstacle: Tax rates,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,d30a,Obstacle: Transport,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,l30d,Obstacle: Regulation of dismissing workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,l30c,Obstacle: Cost of hiring new workers,obstacle,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,e11,Competes with unregistered or informal firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,e32,Competition increased in the last year,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,e33,Cannot raise prices without losing customers,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,e312,Main market dominated by one or a few firms,competition,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,j5,Gift/payment requested during an inspection (among firms inspected),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,
+Nairobi,Personal services,j15,Gift/payment requested for an operating licence (among firms that applied),bribery,"World Bank Enterprise Surveys, Kenya 2025",,,no WBES data,,,,,,

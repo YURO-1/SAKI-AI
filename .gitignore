@@ -29,6 +29,8 @@ data/survey/*
 !data/survey/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/wbes_rules.csv
+!data/processed/sector_benchmarks.csv
 
 # OS / editor
 .DS_Store
@@ -36,3 +38,4 @@ Thumbs.db
 .vscode/
 
 ml-service/models/*.joblib
+!ml-service/models/saki_tier_model.joblib

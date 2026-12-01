@@ -1,0 +1,10 @@
+sector_group,n_establishments,median_monthly_revenue_ksh,p25_monthly_revenue_ksh,p75_monthly_revenue_ksh,median_initial_capital_ksh,p25_initial_capital_ksh,p75_initial_capital_ksh,median_founding_employees,pct_registered,pct_low,pct_medium,pct_high,reliable
+Retail trade,385,19500.0,7800.0,58500.0,150000.0,50000.0,350000.0,1.0,43.6,42.1,44.7,13.2,1
+Business & financial services,131,36000.0,15000.0,232500.0,500000.0,100000.0,2500000.0,2.0,83.2,24.4,38.9,36.6,1
+Education & health,106,60000.0,18000.0,124050.0,250000.0,95000.0,905000.0,2.0,54.7,14.2,50.0,35.8,1
+Personal services,84,18000.0,9000.0,30000.0,80000.0,50000.0,200000.0,2.0,35.7,45.2,50.0,4.8,1
+Manufacturing,76,30000.0,12000.0,150000.0,95000.0,27500.0,310000.0,1.0,55.3,27.6,35.5,36.8,1
+Food & accommodation,69,6300.0,2520.0,17640.0,300000.0,150000.0,1500000.0,3.0,63.8,69.6,20.3,10.1,1
+Wholesale & motor trade,58,68250.0,20475.0,234000.0,225000.0,50000.0,617500.0,1.0,56.9,17.2,41.4,41.4,1
+Other,39,22500.0,6375.0,90000.0,300000.0,50000.0,825000.0,2.0,89.7,43.6,41.0,15.4,1
+Transport & storage,25,210000.0,210000.0,1500000.0,500000.0,300000.0,1000000.0,1.0,88.0,0.0,4.0,96.0,0

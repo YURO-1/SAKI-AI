@@ -85,3 +85,25 @@ npm run dev -- --host 127.0.0.1
 ```
 
 The frontend defaults to the Spring Boot API at `http://localhost:8080`. Override it with `VITE_API_URL` if needed.
+
+## Free public demo deployment
+
+The Render Blueprint in `render.yaml` deploys the static frontend, Spring Boot API, and Python ML service as free services. It uses Neon Free for PostgreSQL instead of Render's free database, which expires after 30 days.
+
+Free hosting is suitable for a demo, not reliable production use: Render free web services sleep after 15 minutes without traffic and can take about a minute to wake. Render also applies a shared monthly free-instance-hours limit. Neon Free scales the database to zero after inactivity and currently includes 100 compute-unit-hours and 1 GB of storage per project; verify current limits before launch.
+
+### Deploy
+
+1. Review the files that will be included in the repository. The deployment requires `ml-service/models/saki_tier_model.joblib`, `data/processed/wbes_rules.csv`, and `data/processed/sector_benchmarks.csv`; `.gitignore` now allows only these runtime assets through.
+2. Push the repository to GitHub. Do not commit credentials.
+3. Create a Neon Free project in the Oregon region and create a database/role. Use the pooled connection host and set `DB_URL` in Render to `jdbc:postgresql://<pooled-host>/<database>?sslmode=require`; enter its role and password as `DB_USERNAME` and `DB_PASSWORD`.
+4. In Render, choose **New → Blueprint**, connect the repository, and apply `render.yaml`. Keep both web services on the **Free** plan.
+5. Add the prompted values in Render's environment settings:
+   - `ML_SERVICE_URL`: the ML service's HTTPS URL, such as `https://saki-nairobi-ml.onrender.com`.
+   - `CORS_ALLOWED_ORIGINS`: the frontend's HTTPS origin, such as `https://saki-nairobi.onrender.com` (origin only, no trailing slash).
+   - `VITE_API_URL`: the API's HTTPS URL, such as `https://saki-nairobi-api.onrender.com`.
+   - `SAKI_ADMIN_EMAIL` and `SAKI_ADMIN_PASSWORD`: a dedicated admin account; the password must be at least 12 characters.
+   - `TAVILY_API_KEY`: set this only if online research should be enabled. Store the key as a Render secret, not in this file or Git.
+6. Deploy all services, then verify `/api/health` on the API and `/health` on the ML service. Open the frontend's `onrender.com` URL.
+
+The names above determine the example Render URLs; if Render assigns different URLs, update `ML_SERVICE_URL`, `CORS_ALLOWED_ORIGINS`, and `VITE_API_URL` to match, then redeploy the API and frontend. Rotate any credentials that have been exposed before putting the public app online.
