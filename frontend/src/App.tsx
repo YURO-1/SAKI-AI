@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import {
   api,
   ApiError,
@@ -7,6 +7,7 @@ import {
   type BusinessIdea,
   type BusinessIdeaInput,
   type ConstraintIndicator,
+  type AdminOverview,
   type ModelMetadata,
   type UserRole,
 } from './api'
@@ -68,8 +69,6 @@ function App() {
   const [activeIdeaId, setActiveIdeaId] = useState<string | null>(null)
   const [activeResearch, setActiveResearch] = useState<BusinessResearch | null>(null)
   const [workspacePage, setWorkspacePage] = useState<WorkspacePage>('overview')
-  const [modelMetadata, setModelMetadata] = useState<ModelMetadata | null>(null)
-  const [modelError, setModelError] = useState('')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
 
@@ -91,22 +90,6 @@ function App() {
     }
   }, [token])
 
-  useEffect(() => {
-    if (!token || role !== 'ADMIN') return
-
-    let cancelled = false
-    api.currentModel(token)
-      .then((metadata) => {
-        if (!cancelled) setModelMetadata(metadata)
-      })
-      .catch((cause: unknown) => {
-        if (!cancelled) setModelError(messageFor(cause))
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [token, role])
-
   async function submitAuth(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault()
     setBusy(true)
@@ -121,8 +104,6 @@ function App() {
       setEmail(email.trim().toLowerCase())
       setToken(response.accessToken)
       setRole(response.role)
-      setModelMetadata(null)
-      setModelError('')
       setPassword('')
       setAuthOpen(false)
     } catch (cause) {
@@ -152,8 +133,6 @@ function App() {
     sessionStorage.removeItem('saki-role')
     setToken(null)
     setRole('USER')
-    setModelMetadata(null)
-    setModelError('')
     setEmail('')
     setIdeas([])
     setActiveAnalysis(null)
@@ -268,6 +247,10 @@ function App() {
         )}
       </>
     )
+  }
+
+  if (role === 'ADMIN') {
+    return <AdminDashboard token={token} email={email} onSignOut={signOut} />
   }
 
   const activeIdea = ideas.find((idea) => idea.id === activeIdeaId)
@@ -560,35 +543,6 @@ function App() {
             </section>
           )}
 
-          {role === 'ADMIN' && workspacePage === 'overview' && (
-            <section id="admin-model" className="panel-card mt-6" aria-labelledby="admin-model-heading">
-              <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
-                <div>
-                  <p className="section-eyebrow">Administrator / Model oversight</p>
-                  <h2 id="admin-model-heading" className="section-title">Current model metadata</h2>
-                  <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-500">This reports the deployed model and its evaluation results. Only one evaluated model is currently available; this page does not switch or activate versions.</p>
-                </div>
-                {modelMetadata && <span className="w-fit rounded-full bg-[#eaf2df] px-3 py-1.5 text-xs font-semibold text-[#4f703e]">Version {modelMetadata.version}</span>}
-              </div>
-              {!modelMetadata && !modelError && <p className="mt-5 text-sm text-slate-500">Loading model metadata…</p>}
-              {modelError && <p role="alert" className="mt-5 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800">{modelError}</p>}
-              {modelMetadata && (
-                <>
-                  <dl className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                    <MetadataValue label="Model" value={modelMetadata.model_name} />
-                    <MetadataValue label="Training records" value={modelMetadata.n_rows_total.toLocaleString()} />
-                    <MetadataValue label="Held-out test accuracy" value={`${(modelMetadata.test_accuracy * 100).toFixed(1)}%`} />
-                    <MetadataValue label="Held-out macro-F1" value={`${(modelMetadata.test_macro_f1 * 100).toFixed(1)}%`} />
-                  </dl>
-                  <div className="mt-4 rounded-xl bg-[#f7f8f5] p-4">
-                    <p className="text-xs font-bold uppercase tracking-wide text-slate-500">Prediction target</p>
-                    <p className="mt-1 text-sm leading-6 text-slate-700">{modelMetadata.target}</p>
-                    <p className="mt-3 text-xs leading-5 text-slate-500">{modelMetadata.limitations}</p>
-                  </div>
-                </>
-              )}
-            </section>
-          )}
           <footer className="mt-8 border-t border-slate-200 py-5 text-xs leading-5 text-slate-500">
             SAKI AI provides decision support, not guarantees. Results reflect historical survey data and should be considered alongside local research.
           </footer>
@@ -596,6 +550,229 @@ function App() {
       </div>
     </div>
   )
+}
+
+function AdminDashboard({ token, email, onSignOut }: { token: string; email: string; onSignOut: () => void }) {
+  const [overview, setOverview] = useState<AdminOverview | null>(null)
+  const [modelMetadata, setModelMetadata] = useState<ModelMetadata | null>(null)
+  const [overviewError, setOverviewError] = useState('')
+  const [modelError, setModelError] = useState('')
+  const [refreshing, setRefreshing] = useState(false)
+  const [lastUpdated, setLastUpdated] = useState<Date | null>(null)
+
+  const loadDashboard = useCallback(() => Promise.allSettled([
+      api.adminOverview(token),
+      api.currentModel(token),
+    ]), [token])
+
+  const updateDashboard = useCallback((
+    [overviewResult, modelResult]: [
+      PromiseSettledResult<AdminOverview>,
+      PromiseSettledResult<ModelMetadata>,
+    ],
+  ) => {
+    if (overviewResult.status === 'fulfilled') {
+      setOverview(overviewResult.value)
+      setOverviewError('')
+    } else {
+      setOverviewError(messageFor(overviewResult.reason))
+    }
+    if (modelResult.status === 'fulfilled') {
+      setModelMetadata(modelResult.value)
+      setModelError('')
+    } else {
+      setModelError(messageFor(modelResult.reason))
+    }
+    setLastUpdated(new Date())
+  }, [])
+
+  useEffect(() => {
+    let cancelled = false
+    void loadDashboard().then(([overviewResult, modelResult]) => {
+      if (cancelled) return
+      updateDashboard([overviewResult, modelResult])
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [loadDashboard, updateDashboard])
+
+  async function refreshDashboard() {
+    setRefreshing(true)
+    updateDashboard(await loadDashboard())
+    setRefreshing(false)
+  }
+
+  const serviceItems = [
+    { label: 'Backend API', detail: 'Admin dashboard connected', available: overview !== null },
+    { label: 'ML prediction service', detail: 'Health endpoint and model loaded', available: overview?.mlServiceHealthy ?? null },
+    { label: 'Online AI research', detail: 'Tavily search credentials configured', available: overview?.onlineResearchConfigured ?? null },
+  ]
+
+  return (
+    <div className="min-h-screen bg-[#f0f3e9] text-slate-900">
+      <div className="mx-auto flex min-h-screen max-w-[1600px]">
+        <aside className="hidden w-[250px] shrink-0 flex-col border-r border-slate-200 bg-white px-5 py-7 lg:flex">
+          <div className="mb-12 flex items-center gap-3">
+            <BrandMark />
+            <span className="text-xl font-extrabold tracking-tight text-[#18372e]">SAKI<span className="text-[#80a944]">AI</span></span>
+          </div>
+          <p className="mb-3 px-3 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400">Administration</p>
+          <nav aria-label="Admin dashboard sections" className="space-y-1">
+            <a className="nav-link nav-link-active" href="#admin-overview">System overview</a>
+            <a className="nav-link" href="#admin-services">Services</a>
+            <a className="nav-link" href="#admin-errors">API errors</a>
+          </nav>
+          <div className="mt-auto rounded-2xl bg-[#f2f6ec] p-4">
+            <p className="text-sm font-bold text-[#264b3e]">Operations dashboard</p>
+            <p className="mt-2 text-xs leading-5 text-slate-600">Monitor service readiness and platform activity. User assessment tools are not available in the admin workspace.</p>
+          </div>
+        </aside>
+
+        <main className="min-w-0 flex-1 px-4 py-5 sm:px-7 lg:px-10 lg:py-8">
+          <header className="mb-8 flex items-center justify-between gap-4">
+            <div className="flex items-center gap-3 lg:hidden">
+              <BrandMark />
+              <span className="font-extrabold text-[#18372e]">SAKI AI · Admin</span>
+            </div>
+            <div className="hidden lg:block">
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#718a54]">SAKI AI · Administration</p>
+              <h1 className="mt-1 text-xl font-bold text-[#19392f]">System overview</h1>
+            </div>
+            <div className="ml-auto flex items-center gap-3">
+              <span className="hidden max-w-48 truncate text-sm text-slate-600 sm:block">{email}</span>
+              <button className="button-secondary !px-4 !py-2 text-sm" onClick={() => void refreshDashboard()} disabled={refreshing}>
+                {refreshing ? 'Refreshing…' : 'Refresh'}
+              </button>
+              <button className="button-secondary !px-4 !py-2 text-sm" onClick={onSignOut}>Sign out</button>
+            </div>
+          </header>
+
+          <nav aria-label="Admin dashboard sections" className="mb-6 flex gap-2 overflow-x-auto pb-1 lg:hidden">
+            <a className="shrink-0 rounded-full bg-[#19392f] px-3 py-2 text-xs font-semibold text-white" href="#admin-overview">Overview</a>
+            <a className="shrink-0 rounded-full border border-[#dce4d6] bg-white px-3 py-2 text-xs font-semibold text-slate-600" href="#admin-services">Services</a>
+            <a className="shrink-0 rounded-full border border-[#dce4d6] bg-white px-3 py-2 text-xs font-semibold text-slate-600" href="#admin-errors">API errors</a>
+          </nav>
+
+          <section id="admin-overview" className="mb-6 overflow-hidden rounded-[26px] bg-[#19392f] px-6 py-7 text-white sm:px-8">
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#c5df9a]">Operations / Live status</p>
+            <div className="mt-3 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+              <div>
+                <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">Platform at a glance</h2>
+                <p className="mt-2 text-sm text-white/70">Service readiness, user registrations, and recent API failures.</p>
+              </div>
+              <p className="text-xs text-white/60">{lastUpdated ? `Updated ${lastUpdated.toLocaleTimeString()}` : 'Loading system status…'}</p>
+            </div>
+          </section>
+
+          {overviewError && <p role="alert" className="mb-5 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800">{overviewError}</p>}
+
+          <div className="mb-7 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            <AdminMetricCard label="ML service" value={overview ? (overview.mlServiceHealthy ? 'Healthy' : 'Unavailable') : '—'} note="Model loaded and health check passed" healthy={overview?.mlServiceHealthy ?? null} />
+            <AdminMetricCard label="AI research" value={overview ? (overview.onlineResearchConfigured ? 'Configured' : 'Not configured') : '—'} note="Online search credentials are set" healthy={overview?.onlineResearchConfigured ?? null} />
+            <AdminMetricCard label="Registered users" value={overview ? overview.registeredUsers.toLocaleString() : '—'} note="All accounts, including administrators" healthy={null} />
+            <AdminMetricCard label="Failed API requests" value={overview ? overview.totalApiErrors.toLocaleString() : '—'} note="4xx/5xx responses since this backend started" healthy={overview ? overview.totalApiErrors === 0 : null} />
+          </div>
+
+          <section id="admin-services" className="panel-card mb-6" aria-labelledby="admin-services-heading">
+            <div className="mb-4">
+              <p className="section-eyebrow">Runtime</p>
+              <h2 id="admin-services-heading" className="section-title">Service health</h2>
+            </div>
+            <div className="divide-y divide-slate-100">
+              {serviceItems.map((service) => (
+                <div key={service.label} className="flex flex-col justify-between gap-2 py-4 first:pt-1 last:pb-1 sm:flex-row sm:items-center">
+                  <div>
+                    <p className="text-sm font-semibold text-slate-800">{service.label}</p>
+                    <p className="mt-1 text-xs text-slate-500">{service.detail}</p>
+                  </div>
+                  <ServiceStatus available={service.available} />
+                </div>
+              ))}
+            </div>
+            <p className="mt-4 text-xs leading-5 text-slate-500">Research status confirms the API key is configured; provider availability is verified when a search is run.</p>
+            <details className="mt-5 rounded-xl border border-slate-200 bg-[#fbfcf9] p-4">
+              <summary className="cursor-pointer text-sm font-semibold text-slate-700">Model details</summary>
+              {modelError && <p role="alert" className="mt-3 text-sm text-rose-700">{modelError}</p>}
+              {modelMetadata ? (
+                <>
+                  <dl className="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+                    <MetadataValue label="Model" value={modelMetadata.model_name} />
+                    <MetadataValue label="Version" value={modelMetadata.version} />
+                    <MetadataValue label="Test accuracy" value={`${(modelMetadata.test_accuracy * 100).toFixed(1)}%`} />
+                    <MetadataValue label="Test macro-F1" value={`${(modelMetadata.test_macro_f1 * 100).toFixed(1)}%`} />
+                  </dl>
+                  <p className="mt-3 text-xs leading-5 text-slate-500">{modelMetadata.limitations}</p>
+                </>
+              ) : !modelError ? <p className="mt-3 text-sm text-slate-500">Loading model details…</p> : null}
+            </details>
+          </section>
+
+          <section id="admin-errors" className="panel-card" aria-labelledby="admin-errors-heading">
+            <div className="mb-4 flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+              <div>
+                <p className="section-eyebrow">Operations log</p>
+                <h2 id="admin-errors-heading" className="section-title">Recent API errors</h2>
+              </div>
+              <p className="text-xs text-slate-500">{overview ? `Tracking since ${new Date(overview.errorTrackingSince).toLocaleString()}` : 'Waiting for backend status'}</p>
+            </div>
+            {!overview ? (
+              <p className="rounded-xl bg-slate-50 p-4 text-sm text-slate-500">Error activity is not available until the admin overview loads.</p>
+            ) : overview.recentApiErrors.length === 0 ? (
+              <p className="rounded-xl bg-[#f5f8f1] p-4 text-sm text-slate-600">No failed API requests recorded since this backend started.</p>
+            ) : (
+              <div className="overflow-x-auto">
+                <table className="w-full min-w-[560px] text-left text-sm">
+                  <thead>
+                    <tr className="border-b border-slate-100 text-xs font-semibold uppercase tracking-wide text-slate-400">
+                      <th className="py-3 pr-4">Time</th><th className="py-3 pr-4">Request</th><th className="py-3 pr-4">Path</th><th className="py-3">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {overview.recentApiErrors.slice().reverse().map((event, index) => (
+                      <tr key={`${event.occurredAt}-${index}`} className="border-b border-slate-50 last:border-0">
+                        <td className="py-3 pr-4 text-xs text-slate-500">{new Date(event.occurredAt).toLocaleString()}</td>
+                        <td className="py-3 pr-4 font-mono text-xs font-semibold text-slate-700">{event.method}</td>
+                        <td className="py-3 pr-4 font-mono text-xs text-slate-600">{event.path}</td>
+                        <td className="py-3"><span className="rounded-full bg-rose-50 px-2.5 py-1 text-xs font-bold text-rose-700">{event.status}</span></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            <p className="mt-4 text-xs leading-5 text-slate-400">Only the latest 25 failed requests are retained in memory. Counts and entries reset when the backend restarts; request paths have UUIDs redacted.</p>
+          </section>
+          <footer className="mt-8 border-t border-slate-200 py-5 text-xs leading-5 text-slate-500">
+            SAKI AI administration · Operational counters are process-local and are not a persistent audit log.
+          </footer>
+        </main>
+      </div>
+    </div>
+  )
+}
+
+function AdminMetricCard({ label, value, note, healthy }: { label: string; value: string; note: string; healthy: boolean | null }) {
+  return (
+    <article className="panel-card !p-5">
+      <div className="flex items-center justify-between gap-2">
+        <p className="text-sm font-medium text-slate-500">{label}</p>
+        <span className={`h-2.5 w-2.5 rounded-full ${healthy === null ? 'bg-slate-300' : healthy ? 'bg-emerald-500' : 'bg-rose-500'}`} aria-hidden="true" />
+      </div>
+      <p className="mt-3 text-2xl font-bold tracking-tight text-slate-900">{value}</p>
+      <p className="mt-1 text-xs text-slate-500">{note}</p>
+    </article>
+  )
+}
+
+function ServiceStatus({ available }: { available: boolean | null }) {
+  const label = available === null ? 'Checking' : available ? 'Available' : 'Unavailable'
+  const style = available === null
+    ? 'bg-slate-100 text-slate-600'
+    : available
+      ? 'bg-emerald-50 text-emerald-700'
+      : 'bg-rose-50 text-rose-700'
+  return <span className={`w-fit rounded-full px-3 py-1.5 text-xs font-bold ${style}`}>{label}</span>
 }
 
 type BusinessPhoto = {

@@ -70,7 +70,10 @@ Key routes:
 - `GET|POST /api/ideas`, `GET|PUT|DELETE /api/ideas/{id}`
 - `POST|GET /api/ideas/{id}/analyses`
 - `GET /api/admin/model` (administrator only; proxies current model metadata)
+- `GET /api/admin/overview` (administrator only; service readiness, registered-user count, and recent failed API requests)
 - `GET /api/health`
+
+Administrator accounts open a separate operations dashboard instead of the user assessment workspace. It shows ML health, whether online research is configured, registered accounts, and recent API errors. Error entries are process-local, retain at most 25 requests, redact UUIDs in paths, and reset when the backend restarts.
 
 ### Run the frontend
 In another PowerShell terminal:

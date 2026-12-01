@@ -88,6 +88,22 @@ export interface ModelMetadata {
   limitations: string
 }
 
+export interface AdminApiErrorEvent {
+  occurredAt: string
+  method: string
+  path: string
+  status: number
+}
+
+export interface AdminOverview {
+  registeredUsers: number
+  mlServiceHealthy: boolean
+  onlineResearchConfigured: boolean
+  totalApiErrors: number
+  recentApiErrors: AdminApiErrorEvent[]
+  errorTrackingSince: string
+}
+
 interface TokenResponse {
   accessToken: string
   tokenType: string
@@ -171,4 +187,7 @@ export const api = {
 
   currentModel: (token: string) =>
     request<ModelMetadata>('/api/admin/model', token),
+
+  adminOverview: (token: string) =>
+    request<AdminOverview>('/api/admin/overview', token),
 }

@@ -112,6 +112,10 @@ class ApiFlowTests {
         mvc.perform(get("/api/admin/model")
                         .header("Authorization", "Bearer " + response.get("accessToken").asText()))
                 .andExpect(status().isForbidden());
+
+        mvc.perform(get("/api/admin/overview")
+                        .header("Authorization", "Bearer " + response.get("accessToken").asText()))
+                .andExpect(status().isForbidden());
     }
 
     @Test
@@ -135,6 +139,36 @@ class ApiFlowTests {
                 .andExpect(status().isOk())
                 .andExpect(result -> assertThat(objectMapper.readTree(result.getResponse().getContentAsString())
                         .get("version").asText()).isEqualTo("test-version"));
+    }
+
+    @Test
+    void administratorsCanViewServiceStatusUserCountAndRecentApiErrors() throws Exception {
+        String email = "overview-admin-" + UUID.randomUUID() + "@example.test";
+        users.save(new UserAccount(email, passwordEncoder.encode("admin-password-123"), UserRole.ADMIN));
+
+        mvc.perform(get("/api/ideas"))
+                .andExpect(status().isUnauthorized());
+
+        MvcResult login = mvc.perform(post("/api/auth/login")
+                        .contentType(APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(
+                                Map.of("email", email, "password", "admin-password-123"))))
+                .andExpect(status().isOk())
+                .andReturn();
+        String token = objectMapper.readTree(login.getResponse().getContentAsString())
+                .get("accessToken").asText();
+
+        MvcResult overview = mvc.perform(get("/api/admin/overview")
+                        .header("Authorization", "Bearer " + token))
+                .andExpect(status().isOk())
+                .andReturn();
+        var response = objectMapper.readTree(overview.getResponse().getContentAsString());
+        assertThat(response.get("registeredUsers").asLong()).isGreaterThanOrEqualTo(1);
+        assertThat(response.get("mlServiceHealthy").isBoolean()).isTrue();
+        assertThat(response.get("onlineResearchConfigured").isBoolean()).isTrue();
+        assertThat(response.get("totalApiErrors").asLong()).isGreaterThanOrEqualTo(1);
+        assertThat(response.get("recentApiErrors").isArray()).isTrue();
+        assertThat(response.get("errorTrackingSince").isTextual()).isTrue();
     }
 
     private String register(String email) throws Exception {
