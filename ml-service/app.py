@@ -155,7 +155,7 @@ def get_constraints(
         "scope": scope,
         "sector": sector,
         "source": "World Bank Enterprise Surveys, Kenya 2025",
-        "indicators": selected.where(pd.notna(selected), None).to_dict(orient="records"),
+        "indicators": selected.astype(object).where(pd.notna(selected), None).to_dict(orient="records"),
     }
 
 

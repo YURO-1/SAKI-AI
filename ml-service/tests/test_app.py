@@ -62,6 +62,20 @@ def test_constraints():
     assert response.json()["indicators"]
 
 
+def test_constraints_with_missing_evidence_returns_null_values():
+    response = client.get(
+        "/constraints",
+        params={"scope": "Nairobi", "sector": "Personal services"},
+    )
+    assert response.status_code == 200
+    no_data = next(
+        indicator
+        for indicator in response.json()["indicators"]
+        if indicator["status"] == "no WBES data"
+    )
+    assert no_data["risk_share"] is None
+
+
 def test_benchmark():
     response = client.get("/benchmarks", params={"sector": "Retail trade"})
     assert response.status_code == 200
