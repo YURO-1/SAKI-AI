@@ -47,29 +47,16 @@ public class AnalysisService {
                     "capital_source_code", idea.getCapitalSourceCode(),
                     "initial_capital_ksh", idea.getInitialCapitalKsh(),
                     "founding_employees", idea.getFoundingEmployees());
-            JsonNode prediction = mlClient.post()
-                    .uri("/predict/revenue-tier")
+            JsonNode assessment = mlClient.post()
+                    .uri("/assessment")
                     .body(predictionInput)
-                    .retrieve()
-                    .body(JsonNode.class);
-            JsonNode constraints = mlClient.get()
-                    .uri(uri -> uri.path("/constraints")
-                            .queryParam("scope", "Nairobi")
-                            .queryParam("sector", idea.getSectorGroup())
-                            .build())
-                    .retrieve()
-                    .body(JsonNode.class);
-            JsonNode benchmark = mlClient.get()
-                    .uri(uri -> uri.path("/benchmarks")
-                            .queryParam("sector", idea.getSectorGroup())
-                            .build())
                     .retrieve()
                     .body(JsonNode.class);
 
             Map<String, Object> result = Map.of(
-                    "revenuePrediction", prediction,
-                    "constraints", constraints,
-                    "benchmark", benchmark,
+                    "revenuePrediction", assessment.get("revenuePrediction"),
+                    "constraints", assessment.get("constraints"),
+                    "benchmark", assessment.get("benchmark"),
                     "assessmentNotes", List.of(
                             "Revenue tier is a historical comparison, not a probability of success.",
                             "WBES constraints are sector-level evidence and may use national fallback data.",

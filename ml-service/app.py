@@ -137,6 +137,15 @@ def predict_revenue_tier(payload: RevenuePredictionInput):
     )
 
 
+@app.post("/assessment")
+def assess_business_idea(payload: RevenuePredictionInput):
+    return {
+        "revenuePrediction": predict_revenue_tier(payload),
+        "constraints": get_constraints(scope="Nairobi", sector=payload.sector_group),
+        "benchmark": get_benchmark(sector=payload.sector_group),
+    }
+
+
 @app.get("/constraints")
 def get_constraints(
     scope: Literal["Kenya", "Nairobi"] = "Nairobi",

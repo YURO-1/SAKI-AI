@@ -18,23 +18,24 @@ def test_health():
 
 
 def test_revenue_prediction():
-    response = client.post(
-        "/predict/revenue-tier",
-        json={
-            "sector_group": "Retail trade",
-            "premises_group": "Commercial premises",
-            "registered": 1,
-            "main_buyer_code": 4,
-            "capital_source_code": 1,
-            "initial_capital_ksh": 150000,
-            "founding_employees": 2,
-        },
-    )
+    response = client.post("/predict/revenue-tier", json=prediction_payload())
     assert response.status_code == 200
     body = response.json()
     assert body["predicted_tier"] in {"Low", "Medium", "High"}
     assert set(body["probabilities"]) == {"Low", "Medium", "High"}
     assert "does not predict" in body["limitation"]
+
+
+def test_combined_assessment_returns_all_existing_evidence():
+    response = client.post("/assessment", json=prediction_payload())
+
+    assert response.status_code == 200
+    body = response.json()
+    assert body["revenuePrediction"]["predicted_tier"] in {"Low", "Medium", "High"}
+    assert body["constraints"]["scope"] == "Nairobi"
+    assert body["constraints"]["sector"] == "Retail trade"
+    assert body["constraints"]["indicators"]
+    assert body["benchmark"]["median_monthly_revenue_ksh"] == 19500.0
 
 
 def test_invalid_prediction_is_rejected():
@@ -51,6 +52,18 @@ def test_invalid_prediction_is_rejected():
         },
     )
     assert response.status_code == 422
+
+
+def prediction_payload():
+    return {
+        "sector_group": "Retail trade",
+        "premises_group": "Commercial premises",
+        "registered": 1,
+        "main_buyer_code": 4,
+        "capital_source_code": 1,
+        "initial_capital_ksh": 150000,
+        "founding_employees": 2,
+    }
 
 
 def test_constraints():
